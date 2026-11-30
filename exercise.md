@@ -6,7 +6,7 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 1. Look at the previous commit messages in this repo. Find an example of a good commit message and a bad one. Quote the messages below, and explain why they are good or bad. 
 
-    *[your answer here]*
+    *A good commit message is "Increased clarity of question 4" which is good because it's specific to question 4 and about intent while a bad commit message like "Added file" is bad because it isn't clear about which file*
 
 2. Commit your answer
 
